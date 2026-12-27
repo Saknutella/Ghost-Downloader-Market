@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T14:59:43Z",
+  "generatedAt": "2026-12-27T15:51:43Z",
   "packs": [
     {
       "id": "vsync_scroll_pack",
       "name": "Smoothie Ghost Downloader",
       "author": "SaKuraSamui",
       "summary": "60-240 Hz 高刷自适应与渲染优化，让界面滚动与交互更丝滑",
-      "version": "2.9.5",
+      "version": "2.9.6",
       "gdMinVersion": "4.6.0",
       "dependencies": [],
       "tags": [
@@ -18,12 +18,12 @@
       "branch": "main",
       "readmePath": "README.md",
       "iconUrl": "https://raw.githubusercontent.com/SaKuraSamui/Smoothie-Ghost-Downloader/main/docs/images/logo.png",
-      "downloadUrl": "https://github.com/SaKuraSamui/Smoothie-Ghost-Downloader/releases/download/v2.9.5/vsync_scroll_pack-2.9.5.zip",
-      "sha256": "dd3e6905bd0fa4459b95a84a6ebaf3ff0ffbe1d9e2287c497b9a3bf5ee4b5ccf",
-      "size": 38109,
-      "stars": 1,
+      "downloadUrl": "https://github.com/SaKuraSamui/Smoothie-Ghost-Downloader/releases/download/v2.9.6/vsync_scroll_pack-2.9.6.zip",
+      "sha256": "fc418c0778325e36b95f1a53aec72fc3e6faac0e829f07bce3b873c5eca385a2",
+      "size": 38893,
+      "stars": 2,
       "isFeatured": true,
-      "changelog": "> [!NOTE]\n> Windows (Windows 10 / 11) is currently recommended for the best experience. macOS and Linux support has been added in this release and remains under ongoing optimization and real-device testing.\n\n### New Features 🎉\n\n* Added macOS adaptive refresh rate support for 60/120 Hz ProMotion displays and external high-refresh-rate monitors, automatically scaling down to save battery when idle and respecting Low Power Mode By @SaKuraSamui\n* Added Linux Wayland compositor-synchronized frame pacing and X11 drift-free high-refresh-rate pacing for multi-monitor setups By @SaKuraSamui\n* Added native 1:1 trackpad and touchpad scrolling support on macOS and Linux while preserving smooth scrolling for traditional mouse wheels By @SaKuraSamui\n\n### Improvements 🔧\n\n* Improved multi-monitor refresh rate handling so opening a dialog on a 60 Hz display no longer lowers the smoothness of the main window on a high-refresh-rate monitor By @SaKuraSamui\n* Expanded supported display refresh rates up to 360 Hz and added real-time adaptation when switching display refresh rates or moving windows between screens with different scaling By @SaKuraSamui\n* Improved fractional DPI scaling alignment on Linux displays and prevented text clipping with CJK fonts on macOS and Linux By @SaKuraSamui\n* Improved file and application icon display on macOS (including \".app\" bundles and downloading files) and on Linux desktop environments (including compound archives such as \".tar.gz\" and \".tar.xz\") By @SaKuraSamui\n\n### Bug Fixes 🐛\n\n* Fixed an immediate error when scrolling or switching pages on Linux By @SaKuraSamui\n* Fixed visual glitches on translucent window effects and blur backgrounds on macOS and Linux By @SaKuraSamui\n* Fixed missing or blank file icons on minimal Linux desktop environments without a full system icon theme By @SaKuraSamui\n* Fixed horizontal touchpad gestures accidentally stopping active vertical scrolling on macOS By @SaKuraSamui\n\n---\n\n> [!NOTE]\n> 当前推荐在 Windows（Windows 10 / 11）下使用以获得最佳体验。本版本新增 macOS 与 Linux 跨平台适配，后续仍会持续进行深度优化与实机打磨。\n\n### 新功能 🎉\n\n* 新增 macOS 60/120 Hz ProMotion 自适应刷新率与外接高刷显示器适配，空闲时自动降低刷新率以节省电量，并自动适配低电量模式 By @SaKuraSamui\n* 新增 Linux Wayland 合成器同步帧调度与 X11 零漂移高刷调度，支持多显示器环境 By @SaKuraSamui\n* 新增 macOS 与 Linux 触控板原生 1:1 跟手滚动支持，同时为传统鼠标滚轮保留丝滑滚动体验 By @SaKuraSamui\n\n### 改进 🔧\n\n* 改进多显示器刷新率独立调度，在 60 Hz 副屏打开弹窗不再拖慢高刷主屏窗口的流畅度 By @SaKuraSamui\n* 扩展刷新率支持范围至 360 Hz，并支持在系统切换刷新率或跨不同缩放比例显示器拖动窗口时实时自适应 By @SaKuraSamui\n* 优化 Linux 分数缩放对齐表现，并改善 macOS 与 Linux 下中文字体的显示完整度 By @SaKuraSamui\n* 优化 macOS（包括 \".app\" 应用与下载中文件）及 Linux（包括 \".tar.gz\"、\".tar.xz\" 等复合压缩包）的文件图标显示 By @SaKuraSamui\n\n### 问题修复 🐛\n\n* 修复 Linux 下滚动或切换页面时立即报错的问题 By @SaKuraSamui\n* 修复 macOS 半透明磨砂背景与 Linux 模糊透明窗口下可能出现的显示异常 By @SaKuraSamui\n* 修复精简 Linux 桌面环境缺少系统图标主题时任务图标显示为空白的问题 By @SaKuraSamui\n* 修复 macOS 下触控板横向滑动意外打断当前纵向惯性滚动的问题 By @SaKuraSamui\n\n---\n\n### Downloads\n\n| Platform | Format | Link |\n|---|---|---|\n| 🪟 Windows / 🍎 macOS / 🐧 Linux | Feature Pack (.zip) | [vsync_scroll_pack-2.9.5.zip](https://github.com/SaKuraSamui/Smoothie-Ghost-Downloader/releases/download/v2.9.5/vsync_scroll_pack-2.9.5.zip) |\n\n---\n\n**Full Changelog**: https://github.com/SaKuraSamui/Smoothie-Ghost-Downloader/compare/v2.9.0...v2.9.5"
+      "changelog": "> [!NOTE]\n> Windows (Windows 10 / 11) is currently recommended for the best experience. macOS and Linux support remains under ongoing optimization and real-device testing.\n\n### Bug Fixes 🐛\n\n* Fixed inconsistent task card layout during scrolling on macOS where action buttons and info-row items collapsed or overlapped instead of matching the native card spacing By @SaKuraSamui\n* Fixed task card text truncation width and fallback layout spacing calculations on Qt styles that resolve layout spacing dynamically (such as macOS `QMacStyle`), ensuring pixel-exact continuity between stationary and scrolling states on both 1x and Retina displays By @SaKuraSamui\n\n---\n\n> [!NOTE]\n> 当前推荐在 Windows（Windows 10 / 11）下使用以获得最佳体验。macOS 与 Linux 适配仍在持续深度优化与实机验证中。\n\n### 问题修复 🐛\n\n* 修复 macOS 下滚动任务列表时样式不一致的问题，解决了滚动期间卡片右侧操作按钮与信息栏元素间距塌陷、紧贴重叠的现象 By @SaKuraSamui\n* 修复在动态计算布局间距的 Qt 样式（如 macOS `QMacStyle`）下卡片文本截断宽度与回退间距计算偏差，确保 1x 与 Retina 屏幕下静止与滚动画面 1:1 无缝衔接 By @SaKuraSamui\n\n---\n\n### Downloads\n\n| Platform | Format | Link |\n|---|---|---|\n| 🪟 Windows / 🍎 macOS / 🐧 Linux | Feature Pack (.zip) | [vsync_scroll_pack-2.9.6.zip](https://github.com/SaKuraSamui/Smoothie-Ghost-Downloader/releases/download/v2.9.6/vsync_scroll_pack-2.9.6.zip) |\n\n---\n\n**Full Changelog**: https://github.com/SaKuraSamui/Smoothie-Ghost-Downloader/compare/v2.9.5...v2.9.6"
     },
     {
       "id": "fnos_pack",
@@ -70,7 +70,7 @@
       "downloadUrl": "https://github.com/SaKuraSamui/Ghost-Downloader-MultiWAN/releases/download/v0.1.2/multi_wan_pack-0.1.2.zip",
       "sha256": "9afefa70f7ead6655b24f520c848231c28409849b2219b81d3701e7fba20e1b0",
       "size": 47522,
-      "stars": 1,
+      "stars": 2,
       "isFeatured": false,
       "changelog": "### Improvements 🔧\n\n* Switched plugin installation and updates to the Ghost Downloader Community Market (`XiaoYouChR/Ghost-Downloader-Market`) for unified update management By @SaKuraSamui\n* Removed the redundant built-in updater and update source options from the Settings panel for a cleaner layout By @SaKuraSamui\n* Added the official Multi-WAN icon to the project README By @SaKuraSamui\n\n---\n\n### 改进 🔧\n\n* 将插件安装与更新切换至 Ghost Downloader 社区插件市场（`XiaoYouChR/Ghost-Downloader-Market`），实现统一的更新管理 By @SaKuraSamui\n* 移除设置面板中冗余的内置插件更新与更新源选项，界面更加简洁清爽 By @SaKuraSamui\n* 在项目 README 中添加官方 Multi-WAN 图标 By @SaKuraSamui\n\n---\n\n### Downloads\n\n| Platform | Format | Link |\n|---|---|---|\n| 🧩 Ghost Downloader 3 Feature Pack (`v4.6.0+`) | .zip | [Download](https://github.com/SaKuraSamui/Ghost-Downloader-MultiWAN/releases/download/v0.1.2/multi_wan_pack-0.1.2.zip) |\n\n> [!TIP]\n> **Quick Install (Windows PowerShell)** (restart Ghost Downloader 3 after installation):\n> ```powershell\n> irm https://raw.githubusercontent.com/SaKuraSamui/Ghost-Downloader-MultiWAN/main/scripts/install_multi_wan_pack.ps1 | iex\n> ```\n>\n> **Quick Install (macOS / Linux)**:\n> ```bash\n> curl -fsSL https://raw.githubusercontent.com/SaKuraSamui/Ghost-Downloader-MultiWAN/main/scripts/install_multi_wan_pack.sh | bash\n> ```\n\n---\n\n**Full Changelog**: https://github.com/SaKuraSamui/Ghost-Downloader-MultiWAN/compare/v0.1.1...v0.1.2"
     }
