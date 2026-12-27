@@ -31,7 +31,7 @@
 <!-- PACKS-TABLE-START -->
 | 功能包 | 作者 | 版本 | 简介 |
 |:--|:--|:--|:--|
-| [Smoothie Ghost Downloader](https://github.com/SaKuraSamui/Smoothie-Ghost-Downloader) (`vsync_scroll_pack`) | [@SaKuraSamui](https://github.com/SaKuraSamui) | `v2.9.0` | 60-240 Hz 高刷自适应与渲染优化，让界面滚动与交互更丝滑 |
+| [Smoothie Ghost Downloader](https://github.com/SaKuraSamui/Smoothie-Ghost-Downloader) (`vsync_scroll_pack`) | [@SaKuraSamui](https://github.com/SaKuraSamui) | `v2.9.5` | 60-240 Hz 高刷自适应与渲染优化，让界面滚动与交互更丝滑 |
 | [Ghost Downloader for NAS](https://github.com/SaKuraSamui/Ghost-Downloader-for-NAS) (`fnos_pack`) | [@SaKuraSamui](https://github.com/SaKuraSamui) | `v4.7.1.1` | 连接群晖、威联通、飞牛等 Docker NAS，远程推送任务与在线播放 |
 | [Ghost Downloader Multi-WAN](https://github.com/SaKuraSamui/Ghost-Downloader-MultiWAN) (`multi_wan_pack`) | [@SaKuraSamui](https://github.com/SaKuraSamui) | `v0.1.2` | 多网卡与路由器多拨带宽叠加，智能调度跑满多条宽带 |
 <!-- PACKS-TABLE-END -->
