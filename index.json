@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:04Z",
+  "generatedAt": "2026-12-27T14:15:27Z",
   "packs": [
     {
       "id": "vsync_scroll_pack",
@@ -54,7 +54,7 @@
       "name": "Ghost Downloader Multi-WAN",
       "author": "SaKuraSamui",
       "summary": "多网卡与路由器多拨带宽叠加，智能调度跑满多条宽带",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "gdMinVersion": "4.6.0",
       "dependencies": [
         "http_pack"
@@ -67,12 +67,12 @@
       "branch": "main",
       "readmePath": "README.md",
       "iconUrl": "https://raw.githubusercontent.com/SaKuraSamui/Ghost-Downloader-MultiWAN/main/docs/images/icon.png",
-      "downloadUrl": "https://github.com/SaKuraSamui/Ghost-Downloader-MultiWAN/releases/download/v0.1.1/multi_wan_pack-0.1.1.zip",
-      "sha256": "ac704ee16579cca18e668bbdef8b0cab5a1f0745dca415c9af8e779ca90d8ea2",
-      "size": 56218,
+      "downloadUrl": "https://github.com/SaKuraSamui/Ghost-Downloader-MultiWAN/releases/download/v0.1.2/multi_wan_pack-0.1.2.zip",
+      "sha256": "9afefa70f7ead6655b24f520c848231c28409849b2219b81d3701e7fba20e1b0",
+      "size": 47522,
       "stars": 1,
       "isFeatured": false,
-      "changelog": "### Improvements 🔧\n\n* Improved reliability of applying the selected network route from the New Task dialog when switching or closing the dialog By @SaKuraSamui\n* Added clearer runtime routing logs to make troubleshooting multi-WAN connections easier By @SaKuraSamui\n* Improved clean shutdown when closing Ghost Downloader while active connections are open By @SaKuraSamui\n\n### Bug Fixes 🐛\n\n* Fixed compatibility with newer Ghost Downloader 3 (`v4.7.1+`) browser emulation profiles so downloads no longer fail on startup By @SaKuraSamui\n* Fixed Bilibili video downloads failing to start when multi-WAN routing is enabled, supporting direct multi-WAN routing for Bilibili MCDN streams and automatic fallback to the system proxy when direct DNS resolution or connection fails By @SaKuraSamui\n\n---\n\n### 改进 🔧\n\n* 提升在新建任务窗口中切换或关闭对话框时传递所选网络线路的可靠性 By @SaKuraSamui\n* 优化多线连接运行时的路由日志输出，方便排查多线网络问题 By @SaKuraSamui\n* 优化在仍有活跃连接时关闭 Ghost Downloader 的退出清理体验 By @SaKuraSamui\n\n### 问题修复 🐛\n\n* 修复与新版 Ghost Downloader 3 (`v4.7.1+`) 浏览器模拟配置的兼容性问题，解决下载任务启动即失败的问题 By @SaKuraSamui\n* 修复开启多线分流时哔哩哔哩视频下载无法启动的问题，支持哔哩哔哩 MCDN 流的多线直连分流，并在直连域名解析或连接失败时自动回退到系统代理 By @SaKuraSamui\n\n---\n\n### Downloads\n\n| Platform | Format | Link |\n|---|---|---|\n| 🧩 Ghost Downloader 3 Feature Pack (`v4.6.0+`) | .zip | [Download](https://github.com/SaKuraSamui/Ghost-Downloader-MultiWAN/releases/download/v0.1.1/multi_wan_pack-0.1.1.zip) |\n\n> [!TIP]\n> **Quick Install (Windows PowerShell)** (restart Ghost Downloader 3 after installation):\n> ```powershell\n> irm https://raw.githubusercontent.com/SaKuraSamui/Ghost-Downloader-MultiWAN/main/scripts/install_multi_wan_pack.ps1 | iex\n> ```\n>\n> **Quick Install (macOS / Linux)**:\n> ```bash\n> curl -fsSL https://raw.githubusercontent.com/SaKuraSamui/Ghost-Downloader-MultiWAN/main/scripts/install_multi_wan_pack.sh | bash\n> ```\n\n---\n\n**Full Changelog**: https://github.com/SaKuraSamui/Ghost-Downloader-MultiWAN/compare/v0.1.0...v0.1.1"
+      "changelog": "### Improvements 🔧\n\n* Switched plugin installation and updates to the Ghost Downloader Community Market (`XiaoYouChR/Ghost-Downloader-Market`) for unified update management By @SaKuraSamui\n* Removed the redundant built-in updater and update source options from the Settings panel for a cleaner layout By @SaKuraSamui\n* Added the official Multi-WAN icon to the project README By @SaKuraSamui\n\n---\n\n### 改进 🔧\n\n* 将插件安装与更新切换至 Ghost Downloader 社区插件市场（`XiaoYouChR/Ghost-Downloader-Market`），实现统一的更新管理 By @SaKuraSamui\n* 移除设置面板中冗余的内置插件更新与更新源选项，界面更加简洁清爽 By @SaKuraSamui\n* 在项目 README 中添加官方 Multi-WAN 图标 By @SaKuraSamui\n\n---\n\n### Downloads\n\n| Platform | Format | Link |\n|---|---|---|\n| 🧩 Ghost Downloader 3 Feature Pack (`v4.6.0+`) | .zip | [Download](https://github.com/SaKuraSamui/Ghost-Downloader-MultiWAN/releases/download/v0.1.2/multi_wan_pack-0.1.2.zip) |\n\n> [!TIP]\n> **Quick Install (Windows PowerShell)** (restart Ghost Downloader 3 after installation):\n> ```powershell\n> irm https://raw.githubusercontent.com/SaKuraSamui/Ghost-Downloader-MultiWAN/main/scripts/install_multi_wan_pack.ps1 | iex\n> ```\n>\n> **Quick Install (macOS / Linux)**:\n> ```bash\n> curl -fsSL https://raw.githubusercontent.com/SaKuraSamui/Ghost-Downloader-MultiWAN/main/scripts/install_multi_wan_pack.sh | bash\n> ```\n\n---\n\n**Full Changelog**: https://github.com/SaKuraSamui/Ghost-Downloader-MultiWAN/compare/v0.1.1...v0.1.2"
     }
   ]
 }
